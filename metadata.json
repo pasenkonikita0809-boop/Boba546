@@ -1,0 +1,6 @@
+{
+  "name": "Недашки",
+  "description": "3D-гра виживання від першої особи в осінньому поліському лісі біля села Недашки: закинуті будівлі, печери, зброя, рослинність, крафт, канібали та кістяна броня.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

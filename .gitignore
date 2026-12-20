@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# AI Studio artifacts, logs, and uploaded screen recordings (unreferenced by the game)
+.aistudio/
+.aistudio/artifacts/brain/
+public/assets/aistudio/
+public/assets/aistudio/*.mp4
